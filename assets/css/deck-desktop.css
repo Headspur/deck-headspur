@@ -13,7 +13,7 @@
 .desktop-2026 .hero { width:100%; height:1041px; margin:0; overflow:visible; }
 .desktop-2026 .hero h1 { width:calc(100% - 80px); max-width:1201px; margin:auto; padding:50px 0 0; font-size:100px; line-height:1; letter-spacing:0; }
 .desktop-2026 .growth-mark { display:inline-block; width:.69em; height:.67em; vertical-align:baseline; margin:0 .015em; }
-.desktop-2026 .hero-art { width:823px; height:823px; top:208px; }
+.desktop-2026 .hero-art { width:823px; height:823px; top:208px; background: #000; border-radius: 50%; }
 .desktop-2026 .hero-photo { width:130.134%; height:130.134%; left:-15.067%; top:-24.301%; }
 .desktop-2026 .graph-badge { left:19px; top:6px; width:119px; height:119px; }
 .desktop-2026 .graph-badge .badge-icon { width:47.0123px; height:47.0123px; left:36.7284px; top:36.7284px; }
